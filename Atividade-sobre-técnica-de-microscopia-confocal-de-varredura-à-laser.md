@@ -1,0 +1,1 @@
+Aqui irei detalhar os procedimentos necessário com base na aula 03 sobre como utilizar esse técnica, além do algoritmo em python.
