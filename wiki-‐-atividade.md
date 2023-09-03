@@ -1,0 +1,1 @@
+Este repositório foi criado, na intenção de realizar as atividades propostas na aula 02. No qual haverá instruções para utilizar o lokomat 
